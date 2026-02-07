@@ -13,9 +13,9 @@ const Dashboard = () => {
   // 🔗 FETCH ALL DASHBOARD DATA
   useEffect(() => {
     Promise.all([
-      fetch('http://localhost:4000/api/skills').then(res => res.json()),
-      fetch('http://localhost:4000/api/student-skills').then(res => res.json()),
-      fetch('http://localhost:4000/api/student-progress').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/skills').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/student-skills').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/student-progress').then(res => res.json()),
     ])
       .then(([skills, studentSkillsData, progress]) => {
         setIndustrySkills(skills);

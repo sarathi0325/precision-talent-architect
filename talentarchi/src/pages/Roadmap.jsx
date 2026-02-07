@@ -9,7 +9,7 @@ const Roadmap = () => {
 
   // 🔗 FETCH ROADMAP FROM BACKEND
   useEffect(() => {
-    fetch('http://localhost:4000/api/roadmap')
+    fetch('https://precision-talent-architect.onrender.com/api/roadmap')
       .then(res => res.json())
       .then(data => setRoadmapItems(data))
       .catch(err => console.error('Roadmap fetch error:', err));

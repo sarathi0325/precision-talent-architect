@@ -19,7 +19,7 @@ const Assessment = () => {
   // FETCH QUESTIONS FROM BACKEND
   // ===============================
   useEffect(() => {
-    fetch('http://localhost:4000/api/assessment/questions')
+    fetch('https://precision-talent-architect.onrender.com/api/assessment/questions')
       .then(res => res.json())
       .then(data => {
         const questions = data.assessmentQuestions || data;

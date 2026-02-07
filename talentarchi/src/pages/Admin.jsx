@@ -22,9 +22,9 @@ const Admin = () => {
   // 🔗 FETCH FROM BACKEND
   useEffect(() => {
     Promise.all([
-      fetch('http://localhost:4000/api/job-roles').then(res => res.json()),
-      fetch('http://localhost:4000/api/students').then(res => res.json()),
-      fetch('http://localhost:4000/api/skills').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/job-roles').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/students').then(res => res.json()),
+      fetch('https://precision-talent-architect.onrender.com/api/skills').then(res => res.json()),
     ])
       .then(([roles, studentsData, skills]) => {
         setJobRoles(roles);

@@ -18,7 +18,7 @@ const Analytics = () => {
 
   // 🔗 FETCH FROM BACKEND
   useEffect(() => {
-    fetch('http://localhost:4000/api/student-progress')
+    fetch('https://precision-talent-architect.onrender.com/api/student-progress')
       .then(res => res.json())
       .then(data => {
         setStudentProgress(data);
